@@ -1,2 +1,4 @@
-# Organiza3dmanager
-App para loja
+# Orgabiza3d-manager
+login Dashboard menu
+impressoras
+filamentos 
